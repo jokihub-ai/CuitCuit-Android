@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.CuitCuit" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/cuit_primary</item>
+        <item name="colorOnPrimary">#FFFFFF</color>
+        <item name="android:windowBackground">@color/cuit_background</item>
+        <item name="android:statusBarColor">@color/cuit_background</item>
+        <item name="android:navigationBarColor">@color/cuit_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

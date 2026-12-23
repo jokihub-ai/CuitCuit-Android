@@ -1,0 +1,9 @@
+<resources>
+    <color name="cuit_primary">#0F766E</color>
+    <color name="cuit_primary_dark">#0D5C56</color>
+    <color name="cuit_background">#F5F8F7</color>
+    <color name="cuit_surface">#FFFFFF</color>
+    <color name="cuit_text">#0F172A</color>
+    <color name="cuit_muted">#64748B</color>
+    <color name="ic_launcher_background">#F5F8F7</color>
+</resources>
