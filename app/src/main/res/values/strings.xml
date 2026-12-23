@@ -1,7 +1,0 @@
-<resources>
-    <string name="app_name">Cuit Cuit</string>
-    <string name="offline_title">Tidak dapat terhubung</string>
-    <string name="offline_message">Periksa koneksi internet kamu atau pastikan alamat server Cuit Cuit sudah aktif.</string>
-    <string name="retry">Coba Lagi</string>
-    <string name="press_back_again">Tekan kembali sekali lagi untuk keluar</string>
-</resources>
